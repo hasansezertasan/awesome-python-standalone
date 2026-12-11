@@ -10,12 +10,12 @@
 
 <p align="center">
     <a href="https://best-of.org" title="Best-of Badge"><img src="http://bit.ly/3o3EHNN"></a>
-    <a href="#Contents" title="Project Count"><img src="https://img.shields.io/badge/projects-54-blue.svg?color=5ac4bf"></a>
+    <a href="#Contents" title="Project Count"><img src="https://img.shields.io/badge/projects-55-blue.svg?color=5ac4bf"></a>
     <a href="#Contribution" title="Contributions are welcome"><img src="https://img.shields.io/badge/contributions-welcome-green.svg"></a>
     <a href="https://github.com/hasansezertasan/awesome-python-standalone/releases" title="Best-of Updates"><img src="https://img.shields.io/github/release-date/hasansezertasan/awesome-python-standalone?color=green&label=updated"></a>
 </p>
 
-This curated list contains 54 awesome open-source projects with a total of 120K stars grouped into 5 categories. All projects are ranked by a project-quality score, which is calculated based on various metrics automatically collected from GitHub and different package managers. If you like to add or update projects, feel free to open an [issue](https://github.com/hasansezertasan/awesome-python-standalone/issues/new/choose), submit a [pull request](https://github.com/hasansezertasan/awesome-python-standalone/pulls), or directly edit the [projects.yaml](https://github.com/hasansezertasan/awesome-python-standalone/edit/main/projects.yaml). Contributions are very welcome!
+This curated list contains 55 awesome open-source projects with a total of 120K stars grouped into 5 categories. All projects are ranked by a project-quality score, which is calculated based on various metrics automatically collected from GitHub and different package managers. If you like to add or update projects, feel free to open an [issue](https://github.com/hasansezertasan/awesome-python-standalone/issues/new/choose), submit a [pull request](https://github.com/hasansezertasan/awesome-python-standalone/pulls), or directly edit the [projects.yaml](https://github.com/hasansezertasan/awesome-python-standalone/edit/main/projects.yaml). Contributions are very welcome!
 
 ## What is a standalone Python application?
 
@@ -31,7 +31,7 @@ The tools below take different routes to get there — bundling the interpreter,
 - [Freezers](#freezers) _26 projects_
 - [Compilers](#compilers) _5 projects_
 - [Zipapps](#zipapps) _4 projects_
-- [Miscellaneous](#miscellaneous) _12 projects_
+- [Miscellaneous](#miscellaneous) _13 projects_
 - [Others](#others) _4 projects_
 
 ## Explanation
@@ -71,7 +71,7 @@ _Small bootstrap binaries that download Python and dependencies on first run (ty
 	git clone https://github.com/ofek/pyapp
 	```
 </details>
-<details><summary><b><a href="https://github.com/razorblade23/PyCrucible">PyCrucible</a></b> (🥉15 ·  ⭐ 220 · 📉) - A robust, cross-platform builder and launcher for.. <code>❗Unlicensed</code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/razorblade23/PyCrucible">PyCrucible</a></b> (🥉15 ·  ⭐ 220) - A robust, cross-platform builder and launcher for Python.. <code>❗Unlicensed</code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/razorblade23/PyCrucible) (👨‍💻 5 · 🔀 5 · 📥 1.1K · 📦 3 · 📋 38 - 21% open · ⏱️ 30.08.2026):
 
@@ -97,38 +97,38 @@ _Bundle the Python interpreter and dependencies into a self-contained package. F
 
 <details><summary><b><a href="https://github.com/pyinstaller/pyinstaller">pyinstaller</a></b> (🥇39 ·  ⭐ 13K) - Freeze (package) Python programs into stand-alone.. <code>❗Unlicensed</code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/pyinstaller/pyinstaller) (👨‍💻 500 · 🔀 1.9K · 📥 750K · 📦 95K · 📋 5.6K - 1% open · ⏱️ 02.12.2026):
+- [GitHub](https://github.com/pyinstaller/pyinstaller) (👨‍💻 500 · 🔀 1.9K · 📥 750K · 📦 95K · 📋 5.6K - 1% open · ⏱️ 07.12.2026):
 
 	```
 	git clone https://github.com/pyinstaller/pyinstaller
 	```
 </details>
-<details><summary><b><a href="https://github.com/RustPython/RustPython">RustPython</a></b> (🥇37 ·  ⭐ 23K · 📈) - A Python Interpreter written in Rust. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/RustPython/RustPython">RustPython</a></b> (🥇37 ·  ⭐ 23K) - A Python Interpreter written in Rust. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/RustPython/RustPython) (👨‍💻 550 · 🔀 1.5K · 📥 7.8K · 📦 900 · 📋 1.5K - 13% open · ⏱️ 04.12.2026):
+- [GitHub](https://github.com/RustPython/RustPython) (👨‍💻 550 · 🔀 1.5K · 📥 8.4K · 📦 900 · 📋 1.5K - 13% open · ⏱️ 11.12.2026):
 
 	```
 	git clone https://github.com/RustPython/RustPython
 	```
 </details>
-<details><summary><b><a href="https://github.com/brentvollebregt/auto-py-to-exe">auto-py-to-exe</a></b> (🥇30 ·  ⭐ 5K · 📈) - Converts .py to .exe using a simple graphical interface. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/beeware/briefcase">briefcase</a></b> (🥇31 ·  ⭐ 3.4K · 📈) - Tools to support converting a Python project into a.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/brentvollebregt/auto-py-to-exe) (👨‍💻 43 · 🔀 800 · 📥 32K · 📦 6.5K · 📋 420 - 0% open · ⏱️ 04.12.2026):
+- [GitHub](https://github.com/beeware/briefcase) (👨‍💻 240 · 🔀 560 · 📥 1.8K · 📦 900 · 📋 1.1K - 12% open · ⏱️ 11.12.2026):
+
+	```
+	git clone https://github.com/beeware/briefcase
+	```
+</details>
+<details><summary><b><a href="https://github.com/brentvollebregt/auto-py-to-exe">auto-py-to-exe</a></b> (🥈30 ·  ⭐ 5K) - Converts .py to .exe using a simple graphical interface. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/brentvollebregt/auto-py-to-exe) (👨‍💻 43 · 🔀 810 · 📥 32K · 📦 6.5K · 📋 420 - 0% open · ⏱️ 04.12.2026):
 
 	```
 	git clone https://github.com/brentvollebregt/auto-py-to-exe
 	```
-- [PyPi](https://pypi.org/project/auto-py-to-exe) (📥 22K / month):
+- [PyPi](https://pypi.org/project/auto-py-to-exe) (📥 21K / month):
 	```
 	pip install auto-py-to-exe
-	```
-</details>
-<details><summary><b><a href="https://github.com/beeware/briefcase">briefcase</a></b> (🥇30 ·  ⭐ 3.4K) - Tools to support converting a Python project into a standalone.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/beeware/briefcase) (👨‍💻 240 · 🔀 560 · 📥 1.7K · 📦 900 · 📋 1.1K - 12% open · ⏱️ 04.12.2026):
-
-	```
-	git clone https://github.com/beeware/briefcase
 	```
 </details>
 <details><summary><b><a href="https://github.com/mherrmann/fbs">fbs</a></b> (🥈25 ·  ⭐ 3.9K · 💤) - Create Python GUIs with Qt in minutes. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
@@ -138,7 +138,7 @@ _Bundle the Python interpreter and dependencies into a self-contained package. F
 	```
 	git clone https://github.com/mherrmann/fbs
 	```
-- [PyPi](https://pypi.org/project/fbs) (📥 2.2K / month):
+- [PyPi](https://pypi.org/project/fbs) (📥 2.3K / month):
 	```
 	pip install fbs
 	```
@@ -151,9 +151,17 @@ _Bundle the Python interpreter and dependencies into a self-contained package. F
 	git clone https://github.com/indygreg/PyOxidizer
 	```
 </details>
-<details><summary><b><a href="https://github.com/conda/constructor">constructor</a></b> (🥈24 ·  ⭐ 500 · 📉) - tool for creating installers from conda packages. <code>❗Unlicensed</code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/py2exe/py2exe">py2exe</a></b> (🥈24 ·  ⭐ 990 · 📈) - Create standalone Windows programs from Python code. <code>❗Unlicensed</code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" style="display:inline;" width="13" height="13"></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/conda/constructor) (👨‍💻 83 · 🔀 180 · 📥 290 · 📦 30 · 📋 470 - 10% open · ⏱️ 03.12.2026):
+- [GitHub](https://github.com/py2exe/py2exe) (👨‍💻 25 · 🔀 120 · 📥 29K · 📦 2.3K · 📋 190 - 8% open · ⏱️ 06.12.2026):
+
+	```
+	git clone https://github.com/py2exe/py2exe
+	```
+</details>
+<details><summary><b><a href="https://github.com/conda/constructor">constructor</a></b> (🥈24 ·  ⭐ 500) - tool for creating installers from conda packages. <code>❗Unlicensed</code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/conda/constructor) (👨‍💻 85 · 🔀 180 · 📥 290 · 📦 30 · 📋 470 - 10% open · ⏱️ 09.12.2026):
 
 	```
 	git clone https://github.com/conda/constructor
@@ -177,7 +185,7 @@ _Bundle the Python interpreter and dependencies into a self-contained package. F
 </details>
 <details><summary><b><a href="https://github.com/marcelotduarte/cx_Freeze">cx_Freeze</a></b> (🥈22 ·  ⭐ 1.6K) - Creates standalone executables from Python scripts with.. <code>❗Unlicensed</code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/marcelotduarte/cx_Freeze) (👨‍💻 130 · 🔀 240 · 📋 1.1K - 3% open · ⏱️ 02.12.2026):
+- [GitHub](https://github.com/marcelotduarte/cx_Freeze) (👨‍💻 130 · 🔀 240 · 📋 1.1K - 3% open · ⏱️ 10.12.2026):
 
 	```
 	git clone https://github.com/marcelotduarte/cx_Freeze
@@ -190,17 +198,9 @@ _Bundle the Python interpreter and dependencies into a self-contained package. F
 	```
 	git clone https://github.com/pytauri/pytauri
 	```
-- [PyPi](https://pypi.org/project/pytauri) (📥 32K / month):
+- [PyPi](https://pypi.org/project/pytauri) (📥 33K / month):
 	```
 	pip install pytauri
-	```
-</details>
-<details><summary><b><a href="https://github.com/py2exe/py2exe">py2exe</a></b> (🥈22 ·  ⭐ 990 · 📉) - Create standalone Windows programs from Python code. <code>❗Unlicensed</code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" style="display:inline;" width="13" height="13"></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/py2exe/py2exe) (👨‍💻 25 · 🔀 120 · 📥 28K · 📦 2.3K · 📋 190 - 9% open · ⏱️ 01.12.2026):
-
-	```
-	git clone https://github.com/py2exe/py2exe
 	```
 </details>
 <details><summary><b><a href="https://github.com/takluyver/pynsist">pynsist</a></b> (🥉20 ·  ⭐ 990) - Build Windows installers for Python applications. <code>❗Unlicensed</code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
@@ -210,7 +210,7 @@ _Bundle the Python interpreter and dependencies into a self-contained package. F
 	```
 	git clone https://github.com/takluyver/pynsist
 	```
-- [PyPi](https://pypi.org/project/pynsist) (📥 4.8K / month):
+- [PyPi](https://pypi.org/project/pynsist) (📥 4.7K / month):
 	```
 	pip install pynsist
 	```
@@ -222,7 +222,7 @@ _Bundle the Python interpreter and dependencies into a self-contained package. F
 	```
 	git clone https://github.com/JonathonReinhart/staticx
 	```
-- [PyPi](https://pypi.org/project/staticx) (📥 47K / month):
+- [PyPi](https://pypi.org/project/staticx) (📥 45K / month):
 	```
 	pip install staticx
 	```
@@ -237,12 +237,12 @@ _Bundle the Python interpreter and dependencies into a self-contained package. F
 </details>
 <details><summary><b><a href="https://github.com/niess/python-appimage">python-appimage</a></b> (🥉15 ·  ⭐ 220) - AppImage distributions of Python. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/niess/python-appimage) (👨‍💻 11 · 🔀 33 · 📥 35K · 📋 81 - 24% open · ⏱️ 05.11.2026):
+- [GitHub](https://github.com/niess/python-appimage) (👨‍💻 11 · 🔀 32 · 📥 37K · 📋 81 - 24% open · ⏱️ 05.11.2026):
 
 	```
 	git clone https://github.com/niess/python-appimage
 	```
-- [PyPi](https://pypi.org/project/python-appimage) (📥 2.9K / month):
+- [PyPi](https://pypi.org/project/python-appimage) (📥 2.8K / month):
 	```
 	pip install python-appimage
 	```
@@ -254,19 +254,19 @@ _Bundle the Python interpreter and dependencies into a self-contained package. F
 	```
 	git clone https://github.com/TanixLu/pyfuze
 	```
-- [PyPi](https://pypi.org/project/pyfuze) (📥 610 / month):
+- [PyPi](https://pypi.org/project/pyfuze) (📥 560 / month):
 	```
 	pip install pyfuze
 	```
 </details>
-<details><summary><b><a href="https://github.com/jamesabel/pyship">pyship</a></b> (🥉12 ·  ⭐ 46) - pyship - ship Python desktop apps to end users. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/jamesabel/pyship">pyship</a></b> (🥉12 ·  ⭐ 48) - pyship - ship Python desktop apps to end users. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/jamesabel/pyship) (👨‍💻 2 · 🔀 3 · 📦 13 · ⏱️ 15.11.2026):
 
 	```
 	git clone https://github.com/jamesabel/pyship
 	```
-- [PyPi](https://pypi.org/project/pyship) (📥 260 / month):
+- [PyPi](https://pypi.org/project/pyship) (📥 220 / month):
 	```
 	pip install pyship
 	```
@@ -278,7 +278,7 @@ _Bundle the Python interpreter and dependencies into a self-contained package. F
 	```
 	git clone https://github.com/metaist/cosmofy
 	```
-- [PyPi](https://pypi.org/project/cosmofy) (📥 64 / month):
+- [PyPi](https://pypi.org/project/cosmofy) (📥 72 / month):
 	```
 	pip install cosmofy
 	```
@@ -302,7 +302,7 @@ _Bundle the Python interpreter and dependencies into a self-contained package. F
 	```
 	git clone https://github.com/likianta/pyportable-installer
 	```
-- [PyPi](https://pypi.org/project/pyportable-installer) (📥 73 / month):
+- [PyPi](https://pypi.org/project/pyportable-installer) (📥 60 / month):
 	```
 	pip install pyportable-installer
 	```
@@ -321,7 +321,7 @@ _Bundle the Python interpreter and dependencies into a self-contained package. F
 </details>
 <details><summary><b><a href="https://github.com/tusharsadhwani/packaged">packaged</a></b> (🥉10 ·  ⭐ 200 · 💤) - The easiest way to ship python applications. <code><a href="http://bit.ly/2KucAZR">❗️GPL-2.0</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/tusharsadhwani/packaged) (👨‍💻 2 · 🔀 8 · 📥 880 · 📋 11 - 36% open · ⏱️ 28.11.2024):
+- [GitHub](https://github.com/tusharsadhwani/packaged) (👨‍💻 2 · 🔀 8 · 📥 890 · 📋 11 - 36% open · ⏱️ 28.11.2024):
 
 	```
 	git clone https://github.com/tusharsadhwani/packaged
@@ -342,7 +342,7 @@ _Bundle the Python interpreter and dependencies into a self-contained package. F
 	```
 	git clone https://github.com/Python-PyQt/pyqtdeploy
 	```
-- [PyPi](https://pypi.org/project/pyqtdeploy) (📥 290 / month):
+- [PyPi](https://pypi.org/project/pyqtdeploy) (📥 270 / month):
 	```
 	pip install pyqtdeploy
 	```
@@ -362,7 +362,7 @@ _Bundle the Python interpreter and dependencies into a self-contained package. F
 	```
 	git clone https://github.com/joaompinto/py2static
 	```
-- [PyPi](https://pypi.org/project/py2static) (📥 22 / month):
+- [PyPi](https://pypi.org/project/py2static) (📥 25 / month):
 	```
 	pip install py2static
 	```
@@ -377,7 +377,7 @@ _Compile Python to C or machine code for performance and obfuscation. Fully stan
 
 <details><summary><b><a href="https://github.com/Nuitka/Nuitka">nuitka</a></b> (🥇32 ·  ⭐ 15K) - Nuitka is a Python compiler written in Python. Its fully.. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" style="display:inline;" width="13" height="13"></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/Nuitka/Nuitka) (👨‍💻 220 · 🔀 790 · 📦 4.3K · 📋 3K - 4% open · ⏱️ 26.11.2026):
+- [GitHub](https://github.com/Nuitka/Nuitka) (👨‍💻 220 · 🔀 800 · 📦 4.3K · 📋 3K - 4% open · ⏱️ 08.12.2026):
 
 	```
 	git clone https://github.com/Nuitka/Nuitka
@@ -385,7 +385,7 @@ _Compile Python to C or machine code for performance and obfuscation. Fully stan
 </details>
 <details><summary><b><a href="https://github.com/exaloop/codon">Codon</a></b> (🥈27 ·  ⭐ 17K) - A high-performance, zero-overhead, extensible Python compiler with.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/exaloop/codon) (👨‍💻 24 · 🔀 610 · 📥 80K · 📋 550 - 16% open · ⏱️ 02.12.2026):
+- [GitHub](https://github.com/exaloop/codon) (👨‍💻 24 · 🔀 610 · 📥 81K · 📋 550 - 16% open · ⏱️ 10.12.2026):
 
 	```
 	git clone https://github.com/exaloop/codon
@@ -398,14 +398,14 @@ _Compile Python to C or machine code for performance and obfuscation. Fully stan
 	```
 	git clone https://github.com/py2many/py2many
 	```
-- [PyPi](https://pypi.org/project/py2many) (📥 440 / month):
+- [PyPi](https://pypi.org/project/py2many) (📥 400 / month):
 	```
 	pip install py2many
 	```
 </details>
 <details><summary><b><a href="https://github.com/shedskin/shedskin">Shed Skin</a></b> (🥉22 ·  ⭐ 1K) - Shed Skin is a restricted-Python-to-C++ transpiler. Read.. <code>❗Unlicensed</code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/shedskin/shedskin) (👨‍💻 30 · 🔀 120 · 📥 16K · 📋 650 - 18% open · ⏱️ 04.12.2026):
+- [GitHub](https://github.com/shedskin/shedskin) (👨‍💻 30 · 🔀 120 · 📥 16K · 📋 650 - 18% open · ⏱️ 10.12.2026):
 
 	```
 	git clone https://github.com/shedskin/shedskin
@@ -418,7 +418,7 @@ _Compile Python to C or machine code for performance and obfuscation. Fully stan
 	```
 	git clone https://github.com/wasmerio/py2wasm
 	```
-- [PyPi](https://pypi.org/project/py2wasm) (📥 180 / month):
+- [PyPi](https://pypi.org/project/py2wasm) (📥 210 / month):
 	```
 	pip install py2wasm
 	```
@@ -433,7 +433,7 @@ _Package the application as an executable zip archive. Requires Python to alread
 
 <details><summary><b><a href="https://github.com/pex-tool/pex">pex</a></b> (🥇29 ·  ⭐ 4.2K) - A tool for generating .pex (Python EXecutable) files, lock files and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/pex-tool/pex) (👨‍💻 130 · 🔀 320 · 📥 1M · 📋 1.3K - 4% open · ⏱️ 03.12.2026):
+- [GitHub](https://github.com/pex-tool/pex) (👨‍💻 130 · 🔀 320 · 📥 1.1M · 📋 1.3K - 4% open · ⏱️ 10.12.2026):
 
 	```
 	git clone https://github.com/pex-tool/pex
@@ -454,7 +454,7 @@ _Package the application as an executable zip archive. Requires Python to alread
 	```
 	git clone https://github.com/facundobatista/pyempaq
 	```
-- [PyPi](https://pypi.org/project/pyempaq) (📥 92 / month):
+- [PyPi](https://pypi.org/project/pyempaq) (📥 45 / month):
 	```
 	pip install pyempaq
 	```
@@ -466,7 +466,7 @@ _Package the application as an executable zip archive. Requires Python to alread
 	```
 	git clone https://github.com/ClericPy/zipapps
 	```
-- [PyPi](https://pypi.org/project/zipapps) (📥 4K / month):
+- [PyPi](https://pypi.org/project/zipapps) (📥 2.2K / month):
 	```
 	pip install zipapps
 	```
@@ -479,9 +479,9 @@ _Package the application as an executable zip archive. Requires Python to alread
 
 _If you can think of a more appropriate category for the items below, PRs welcome!_
 
-<details><summary><b><a href="https://github.com/conda/conda-pack">conda-pack</a></b> (🥇30 ·  ⭐ 580 · 📉) - Package conda environments for redistribution. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/conda/conda-pack">conda-pack</a></b> (🥇30 ·  ⭐ 580) - Package conda environments for redistribution. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/conda/conda-pack) (👨‍💻 44 · 🔀 100 · 📦 3.9K · 📋 180 - 5% open · ⏱️ 08.11.2026):
+- [GitHub](https://github.com/conda/conda-pack) (👨‍💻 44 · 🔀 100 · 📦 3.9K · 📋 180 - 5% open · ⏱️ 07.12.2026):
 
 	```
 	git clone https://github.com/conda/conda-pack
@@ -491,21 +491,21 @@ _If you can think of a more appropriate category for the items below, PRs welcom
 	pip install conda-pack
 	```
 </details>
-<details><summary><b><a href="https://github.com/dmgbuild/dmgbuild">dmgbuild</a></b> (🥇28 ·  ⭐ 210) - macOS command line utility to build disk images. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/dmgbuild/dmgbuild">dmgbuild</a></b> (🥇28 ·  ⭐ 220) - macOS command line utility to build disk images. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/dmgbuild/dmgbuild) (👨‍💻 30 · 🔀 46 · 📥 26 · 📦 1.4K · 📋 52 - 7% open · ⏱️ 16.11.2026):
+- [GitHub](https://github.com/dmgbuild/dmgbuild) (👨‍💻 30 · 🔀 46 · 📥 34 · 📦 1.4K · 📋 52 - 7% open · ⏱️ 07.12.2026):
 
 	```
 	git clone https://github.com/dmgbuild/dmgbuild
 	```
-- [PyPi](https://pypi.org/project/dmgbuild) (📥 240K / month):
+- [PyPi](https://pypi.org/project/dmgbuild) (📥 250K / month):
 	```
 	pip install dmgbuild
 	```
 </details>
 <details><summary><b><a href="https://github.com/winpython/winpython">WinPython</a></b> (🥈26 ·  ⭐ 2.3K) - A free Python-distribution for Windows platform, including.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/winpython/winpython) (👨‍💻 27 · 🔀 350 · 📥 120K · 📋 700 - 11% open · ⏱️ 22.11.2026):
+- [GitHub](https://github.com/winpython/winpython) (👨‍💻 27 · 🔀 350 · 📥 130K · 📋 700 - 11% open · ⏱️ 06.12.2026):
 
 	```
 	git clone https://github.com/winpython/winpython
@@ -513,20 +513,20 @@ _If you can think of a more appropriate category for the items below, PRs welcom
 </details>
 <details><summary><b><a href="https://github.com/sveinbjornt/Platypus">Platypus</a></b> (🥈21 ·  ⭐ 3.5K · 💤) - Create native macOS applications from command line scripts. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/sveinbjornt/Platypus) (👨‍💻 15 · 🔀 200 · 📥 44K · 📋 280 - 12% open · ⏱️ 27.04.2026):
+- [GitHub](https://github.com/sveinbjornt/Platypus) (👨‍💻 15 · 🔀 200 · 📥 45K · 📋 280 - 12% open · ⏱️ 27.04.2026):
 
 	```
 	git clone https://github.com/sveinbjornt/Platypus
 	```
 </details>
-<details><summary><b><a href="https://github.com/mwilliamson/stickytape">stickytape</a></b> (🥈17 ·  ⭐ 250 · 💤) - Convert Python packages into a single script. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/mwilliamson/stickytape">stickytape</a></b> (🥈17 ·  ⭐ 260 · 💤) - Convert Python packages into a single script. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/mwilliamson/stickytape) (👨‍💻 4 · 🔀 29 · 📦 67 · 📋 25 - 12% open · ⏱️ 01.05.2023):
 
 	```
 	git clone https://github.com/mwilliamson/stickytape
 	```
-- [PyPi](https://pypi.org/project/stickytape) (📥 6.2K / month):
+- [PyPi](https://pypi.org/project/stickytape) (📥 7.2K / month):
 	```
 	pip install stickytape
 	```
@@ -543,6 +543,14 @@ _If you can think of a more appropriate category for the items below, PRs welcom
 	pip install xar
 	```
 </details>
+<details><summary><b><a href="https://github.com/bjia56/portable-python">portable-python</a></b> (🥉16 ·  ⭐ 91 · 📈) - Portable Python binaries. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/bjia56/portable-python) (👨‍💻 5 · 🔀 6 · 📥 14K · 📦 13 · ⏱️ 31.10.2026):
+
+	```
+	git clone https://github.com/bjia56/portable-python
+	```
+</details>
 <details><summary><b><a href="https://github.com/nylas/make-deb">make-deb</a></b> (🥉12 ·  ⭐ 290 · 💤) - Tool for building debian packages from your python projects. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/nylas/make-deb) (👨‍💻 4 · 🔀 33 · 📦 28 · 📋 20 - 65% open · ⏱️ 28.03.2016):
@@ -550,7 +558,7 @@ _If you can think of a more appropriate category for the items below, PRs welcom
 	```
 	git clone https://github.com/nylas/make-deb
 	```
-- [PyPi](https://pypi.org/project/make-deb) (📥 19 / month):
+- [PyPi](https://pypi.org/project/make-deb) (📥 15 / month):
 	```
 	pip install make-deb
 	```
@@ -582,7 +590,7 @@ _If you can think of a more appropriate category for the items below, PRs welcom
 	```
 	git clone https://github.com/Akrog/pinliner
 	```
-- [PyPi](https://pypi.org/project/pinliner) (📥 43 / month):
+- [PyPi](https://pypi.org/project/pinliner) (📥 61 / month):
 	```
 	pip install pinliner
 	```
@@ -602,7 +610,7 @@ _If you can think of a more appropriate category for the items below, PRs welcom
 	```
 	git clone https://github.com/gammazero/pymakeself
 	```
-- [PyPi](https://pypi.org/project/pymakeself) (📥 130 / month):
+- [PyPi](https://pypi.org/project/pymakeself) (📥 100 / month):
 	```
 	pip install pymakeself
 	```
